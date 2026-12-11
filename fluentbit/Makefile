@@ -18,6 +18,5 @@ pf9-image: | $(BUILDDIR) ; $(info Building Docker image for pf9 Repo...) @ ## Bu
 	echo ${PF9_TAG} > $(BUILDDIR)/container-tag
 
 pf9-push: 
-	docker login
 	docker push $(PF9_TAG)\
 	&& docker rmi $(PF9_TAG)
